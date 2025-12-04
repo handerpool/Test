@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories_array">
+        <item>Alimentation</item>
+        <item>Transport</item>
+        <item>Shopping</item>
+        <item>Santé</item>
+        <item>Factures</item>
+        <item>Loisirs</item>
+        <item>Éducation</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
